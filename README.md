@@ -2,11 +2,11 @@
 
 A cute running character on your Cinnamon panel. The running speed depends on your CPU usage, shown in the tooltip and optionally as a percentage next to the icon.
 
-This is a Cinnamon applet (Xlet) port of [Jas0nG/RunCat_for_Linux](https://github.com/Jas0nG/RunCat_for_Linux), with **53 runners** from [runcat-dev/RunnerGallery](https://github.com/runcat-dev/RunnerGallery) and a tintable icon color inspired by [alasrjadeed/RunCat-Lumina](https://github.com/alasrjadeed/RunCat-Lumina). Original concept by [Kyome22/RunCat_for_windows](https://github.com/Kyome22/RunCat_for_windows).
+This is a Cinnamon applet (Xlet) port of [Jas0nG/RunCat_for_Linux](https://github.com/Jas0nG/RunCat_for_Linux), with **61 runners** from [runcat-dev/RunnerGallery](https://github.com/runcat-dev/RunnerGallery) and a tintable icon color inspired by [alasrjadeed/RunCat-Lumina](https://github.com/alasrjadeed/RunCat-Lumina). Original concept by [Kyome22/RunCat_for_windows](https://github.com/Kyome22/RunCat_for_windows).
 
 ## Features
 
-- 53 runners (cats, dogs, fox, deer, dinosaur, rubber duck, …) — pick one in the applet settings
+- 61 runners (cats, dogs, fox, deer, dinosaur, rubber duck, …) — pick one in the applet settings
 - Monochrome runners are tinted to any custom color (white by default, suits dark panels); color runners keep their colors
 - Optional CPU percentage label next to the icon
 - Customizable icon size (or automatic, following the panel); wide runners keep their aspect ratio — the applet grows horizontally instead of squishing them (when Cogl/Clutter.Image is available, otherwise plain square St.Icon)
@@ -55,7 +55,7 @@ Right-click the applet → **Configure...**:
 ├── settings-schema.json applet settings (runner list, colors, sizes)
 ├── stylesheet.css
 ├── install.sh
-├── runners/             53 runners from runcat-dev/RunnerGallery
+├── runners/             61 runners from runcat-dev/RunnerGallery
 │   ├── manifest.json    generated index consumed by applet.js
 │   ├── AUTHORS.md       per-runner attribution
 │   └── <id>/{frames,metadata.json,preview.png}

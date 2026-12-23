@@ -1,6 +1,13 @@
 {
   "runners": [
     {
+      "id": "4wd-suv",
+      "name": "4WD SUV",
+      "author": "taranchuLa",
+      "type": "monochrome",
+      "frames": 6
+    },
+    {
       "id": "alien-wave",
       "name": "Alien Wave",
       "author": "Oren (oren-apono)",
@@ -55,6 +62,13 @@
       "author": "Takuto Nakamura (Kyome22)",
       "type": "monochrome",
       "frames": 6
+    },
+    {
+      "id": "christmas-tree",
+      "name": "Christmas Tree",
+      "author": "Hyuntae Jeong (Hyuntae-Jeong)",
+      "type": "color",
+      "frames": 12
     },
     {
       "id": "classic-cat",
@@ -176,6 +190,13 @@
       "frames": 5
     },
     {
+      "id": "golden-cat",
+      "name": "Golden Cat",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "color",
+      "frames": 10
+    },
+    {
       "id": "golden-retriever",
       "name": "Golden Retriever",
       "author": "Takuto Nakamura (Kyome22)",
@@ -195,6 +216,13 @@
       "author": "Takuto Nakamura (Kyome22)",
       "type": "monochrome",
       "frames": 15
+    },
+    {
+      "id": "hopping-magpie",
+      "name": "Hopping Magpie",
+      "author": "mercial6",
+      "type": "color",
+      "frames": 8
     },
     {
       "id": "horse",
@@ -230,6 +258,20 @@
       "author": "Lee Hyun Woo (cbnuleehyunwoo)",
       "type": "color",
       "frames": 18
+    },
+    {
+      "id": "metal-guitarist",
+      "name": "Metal Guitarist",
+      "author": "tknhs",
+      "type": "monochrome",
+      "frames": 12
+    },
+    {
+      "id": "neon-snail",
+      "name": "Neon Snail",
+      "author": "GUILTYxC",
+      "type": "color",
+      "frames": 12
     },
     {
       "id": "otter",
@@ -302,6 +344,13 @@
       "frames": 5
     },
     {
+      "id": "star-snacker",
+      "name": "Star Snacker",
+      "author": "davidy1402",
+      "type": "color",
+      "frames": 16
+    },
+    {
       "id": "stick-figure",
       "name": "Stick Figure",
       "author": "Takuto Nakamura (Kyome22)",
@@ -356,6 +405,13 @@
       "author": "Takuto Nakamura (Kyome22)",
       "type": "monochrome",
       "frames": 10
+    },
+    {
+      "id": "wave-octopus",
+      "name": "Wave Octopus",
+      "author": "GUILTYxC",
+      "type": "color",
+      "frames": 12
     },
     {
       "id": "welsh-corgi",
