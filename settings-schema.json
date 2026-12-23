@@ -1,0 +1,118 @@
+{
+    "appearance-section": {
+        "type": "section",
+        "description": "Appearance",
+        "keys": [
+            "runner",
+            "icon_color",
+            "show_percentage",
+            "icon_size",
+            "label_size"
+        ]
+    },
+    "runner": {
+        "type": "combobox",
+        "description": "Runner",
+        "tooltip": "Character that runs on the panel",
+        "default": "classic-cat",
+        "options": {
+            "Alien Wave": "alien-wave",
+            "Beagle": "beagle",
+            "Bird": "bird",
+            "Blinky Eyes": "blinky-eyes",
+            "Border Collie": "border-collie",
+            "Cat's Tail": "cat-tail",
+            "Chicken": "chicken",
+            "Chihuahua": "chihuahua",
+            "Classic Cat": "classic-cat",
+            "Cow Abduction": "cow-abduction",
+            "Cutting Chai": "cutting-chai",
+            "Dachshund": "dachshund",
+            "Deer": "deer",
+            "Dinosaur": "dinosaur",
+            "Dogeza": "dogeza",
+            "Dojo Panda": "dojo-panda",
+            "Dolphin": "dolphin",
+            "Dots": "dots",
+            "Double Crank": "double-crank",
+            "Escapement": "escapement",
+            "Fishman": "fishman",
+            "Flash Cat": "flash-cat",
+            "Formula Car": "formula-car",
+            "Fox": "fox",
+            "Frog": "frog",
+            "Golden Retriever": "golden-retriever",
+            "Greyhound": "greyhound",
+            "Hecken Link": "hecken-link",
+            "Horse": "horse",
+            "Icosahedron": "icosahedron",
+            "Jack Russell Terrier": "jack-russell-terrier",
+            "Lift Bro": "lift-bro",
+            "Light Stick Dance": "light-stick-dance",
+            "Otter": "otter",
+            "Penguin": "penguin",
+            "Rabbit": "rabbit",
+            "Record Player": "record-player",
+            "Reindeer Sleigh": "reindeer-sleigh",
+            "Rubber Duck": "rubber-duck",
+            "Shiba Inu": "shiba-inu",
+            "Sisyphus": "sisyphus",
+            "Spinning Bonfire": "spinning-bonfire",
+            "Squirrel": "squirrel",
+            "Stick Figure": "stick-figure",
+            "Sushi": "sushi",
+            "Swift Bird": "swift-bird",
+            "Toy Poodle": "toy-poodle",
+            "Turtle": "turtle",
+            "Uhooi": "uhooi",
+            "Wall Breaker": "wall-breaker",
+            "Wankel Engine": "wankel-engine",
+            "Welsh Corgi": "welsh-corgi",
+            "Wind Chime": "wind-chime"
+        }
+    },
+    "icon_color": {
+        "type": "colorchooser",
+        "description": "Icon color",
+        "tooltip": "Tint for monochrome runners (ignored for color runners). White suits dark panels.",
+        "default": "#FFFFFF"
+    },
+    "show_percentage": {
+        "type": "switch",
+        "description": "Show CPU percentage next to the icon",
+        "default": false
+    },
+    "icon_size": {
+        "type": "spinbutton",
+        "description": "Icon size",
+        "tooltip": "Icon size in pixels; 0 = match the panel icon size",
+        "min": 0,
+        "max": 128,
+        "step": 1,
+        "units": "px",
+        "default": 0
+    },
+    "label_size": {
+        "type": "spinbutton",
+        "description": "CPU label size",
+        "tooltip": "Font size of the CPU percentage label in pixels; 0 = automatic (half the icon height)",
+        "min": 0,
+        "max": 64,
+        "step": 1,
+        "units": "px",
+        "default": 0
+    },
+    "behavior-section": {
+        "type": "section",
+        "description": "Behavior",
+        "keys": [
+            "positive_correlation"
+        ]
+    },
+    "positive_correlation": {
+        "type": "switch",
+        "description": "Higher CPU usage = faster runner",
+        "tooltip": "When off (default), the runner slows down as CPU usage rises",
+        "default": false
+    }
+}

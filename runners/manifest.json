@@ -1,0 +1,375 @@
+{
+  "runners": [
+    {
+      "id": "alien-wave",
+      "name": "Alien Wave",
+      "author": "Oren (oren-apono)",
+      "type": "monochrome",
+      "frames": 30
+    },
+    {
+      "id": "beagle",
+      "name": "Beagle",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 9
+    },
+    {
+      "id": "bird",
+      "name": "Bird",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 5
+    },
+    {
+      "id": "blinky-eyes",
+      "name": "Blinky Eyes",
+      "author": "Lorenz Rosenbohm (neonduplex)",
+      "type": "color",
+      "frames": 12
+    },
+    {
+      "id": "border-collie",
+      "name": "Border Collie",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 8
+    },
+    {
+      "id": "cat-tail",
+      "name": "Cat's Tail",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 8
+    },
+    {
+      "id": "chicken",
+      "name": "Chicken",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 5
+    },
+    {
+      "id": "chihuahua",
+      "name": "Chihuahua",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 6
+    },
+    {
+      "id": "classic-cat",
+      "name": "Classic Cat",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 5
+    },
+    {
+      "id": "cow-abduction",
+      "name": "Cow Abduction",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 14
+    },
+    {
+      "id": "cutting-chai",
+      "name": "Cutting Chai",
+      "author": "Meerav Shah (Meerav29)",
+      "type": "monochrome",
+      "frames": 8
+    },
+    {
+      "id": "dachshund",
+      "name": "Dachshund",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 9
+    },
+    {
+      "id": "deer",
+      "name": "Deer",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 9
+    },
+    {
+      "id": "dinosaur",
+      "name": "Dinosaur",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 7
+    },
+    {
+      "id": "dogeza",
+      "name": "Dogeza",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 17
+    },
+    {
+      "id": "dojo-panda",
+      "name": "Dojo Panda",
+      "author": "IshankChoudhary (IshankChoudhary)",
+      "type": "color",
+      "frames": 12
+    },
+    {
+      "id": "dolphin",
+      "name": "Dolphin",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 9
+    },
+    {
+      "id": "dots",
+      "name": "Dots",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 10
+    },
+    {
+      "id": "double-crank",
+      "name": "Double Crank",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 15
+    },
+    {
+      "id": "escapement",
+      "name": "Escapement",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 24
+    },
+    {
+      "id": "fishman",
+      "name": "Fishman",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 5
+    },
+    {
+      "id": "flash-cat",
+      "name": "Flash Cat",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "color",
+      "frames": 5
+    },
+    {
+      "id": "formula-car",
+      "name": "Formula Car",
+      "author": "Meerav Shah (Meerav29)",
+      "type": "monochrome",
+      "frames": 8
+    },
+    {
+      "id": "fox",
+      "name": "Fox",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 8
+    },
+    {
+      "id": "frog",
+      "name": "Frog",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 5
+    },
+    {
+      "id": "golden-retriever",
+      "name": "Golden Retriever",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 8
+    },
+    {
+      "id": "greyhound",
+      "name": "Greyhound",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 8
+    },
+    {
+      "id": "hecken-link",
+      "name": "Hecken Link",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 15
+    },
+    {
+      "id": "horse",
+      "name": "Horse",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 6
+    },
+    {
+      "id": "icosahedron",
+      "name": "Icosahedron",
+      "author": "sean (ksssssw)",
+      "type": "monochrome",
+      "frames": 12
+    },
+    {
+      "id": "jack-russell-terrier",
+      "name": "Jack Russell Terrier",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 7
+    },
+    {
+      "id": "lift-bro",
+      "name": "Lift Bro",
+      "author": "KentaroxKondo",
+      "type": "monochrome",
+      "frames": 8
+    },
+    {
+      "id": "light-stick-dance",
+      "name": "Light Stick Dance",
+      "author": "Lee Hyun Woo (cbnuleehyunwoo)",
+      "type": "color",
+      "frames": 18
+    },
+    {
+      "id": "otter",
+      "name": "Otter",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 8
+    },
+    {
+      "id": "penguin",
+      "name": "Penguin",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 5
+    },
+    {
+      "id": "rabbit",
+      "name": "Rabbit",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 5
+    },
+    {
+      "id": "record-player",
+      "name": "Record Player",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 5
+    },
+    {
+      "id": "reindeer-sleigh",
+      "name": "Reindeer Sleigh",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 5
+    },
+    {
+      "id": "rubber-duck",
+      "name": "Rubber Duck",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 6
+    },
+    {
+      "id": "shiba-inu",
+      "name": "Shiba Inu",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 8
+    },
+    {
+      "id": "sisyphus",
+      "name": "Sisyphus",
+      "author": "twjohnwu",
+      "type": "monochrome",
+      "frames": 8
+    },
+    {
+      "id": "spinning-bonfire",
+      "name": "Spinning Bonfire",
+      "author": "kujira-wak",
+      "type": "color",
+      "frames": 10
+    },
+    {
+      "id": "squirrel",
+      "name": "Squirrel",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 5
+    },
+    {
+      "id": "stick-figure",
+      "name": "Stick Figure",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 5
+    },
+    {
+      "id": "sushi",
+      "name": "Sushi",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "color",
+      "frames": 16
+    },
+    {
+      "id": "swift-bird",
+      "name": "Swift Bird",
+      "author": "Ryan Token (ryan-token)",
+      "type": "monochrome",
+      "frames": 8
+    },
+    {
+      "id": "toy-poodle",
+      "name": "Toy Poodle",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 8
+    },
+    {
+      "id": "turtle",
+      "name": "Turtle",
+      "author": "Sangyoon (Sangyoon98)",
+      "type": "monochrome",
+      "frames": 8
+    },
+    {
+      "id": "uhooi",
+      "name": "Uhooi",
+      "author": "Mao Kawaguchi (uhooi)",
+      "type": "color",
+      "frames": 10
+    },
+    {
+      "id": "wall-breaker",
+      "name": "Wall Breaker",
+      "author": "\u603b\u94bb\u98ce (custsly)",
+      "type": "color",
+      "frames": 16
+    },
+    {
+      "id": "wankel-engine",
+      "name": "Wankel Engine",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 10
+    },
+    {
+      "id": "welsh-corgi",
+      "name": "Welsh Corgi",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 7
+    },
+    {
+      "id": "wind-chime",
+      "name": "Wind Chime",
+      "author": "Takuto Nakamura (Kyome22)",
+      "type": "monochrome",
+      "frames": 8
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+    "uuid": "runcat",
+    "name": "RunCat",
+    "description": "A cute running character on your panel. The running speed depends on your CPU usage. 53 runners to choose from.",
+    "version": "1.1.0",
+    "max-instances": "1",
+    "cinnamon-version": ["5.4", "5.6", "5.8", "6.0", "6.2", "6.4", "6.6", "6.8"]
+}
